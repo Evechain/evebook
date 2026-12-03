@@ -30,7 +30,7 @@ The kernel remains authoritative, and all live state is derived from immutable e
 
 ## File extensions
 
-Vector Space uses two source extensions:
+Evechain Vector Language uses two source extensions:
 
 - `.vx` — executable Vector Language program
 - `.vdx` — Vector Data / declaration module
@@ -84,7 +84,7 @@ transfer treasury to reserve amount 10;
 project treasury into staking_pool amount 20 policy staking_v1;
 reconstruct treasury from proj_001;
 query treasury.certification;
-````
+```
 
 ---
 
@@ -107,7 +107,7 @@ These rules are aligned with the Evechain protocol design, where the event graph
 ## Repository layout
 
 ```text
-vectorspace/
+evebook/
 ├── Cargo.toml
 ├── README.md
 ├── grammar/
@@ -757,7 +757,7 @@ A fuller next phase could include:
 
 ## Summary
 
-Vector Space is the language and tooling layer for the Evechain.
+Evechain Vector Language is the language and tooling layer for the network.
 
 It gives developers a human-readable way to express deterministic vector state changes while preserving the protocol’s core invariants:
 
